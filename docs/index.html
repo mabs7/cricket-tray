@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="X2aO_wCwpkXYYxWlckBZ66yyuYyz10O1MfuBj0jpOd0" />
   <title>Cricket Tray — Live Cricket Score Widget (Windows &amp; macOS)</title>
-  <meta name="description" content="A minimalist desktop widget for Pakistan, senior international cricket, and 6 major leagues (PSL, IPL, BPL, BBL, SA20, The Hundred). Floating bar on Windows; persistent floating score bar or classic menu bar ticker on macOS, plus a boxed scorecard with batters, bowlers, and recent overs. Free, portable, zero tracking." />
+  <meta name="description" content="A minimalist desktop widget for Pakistan, senior international cricket, and 6 major leagues (PSL, IPL, BPL, BBL, SA20, The Hundred). Floating bar on Windows; persistent floating score bar or classic menu bar ticker on macOS, plus a boxed scorecard with batters, bowlers, and recent overs. Free, portable, privacy-first." />
   <meta name="keywords" content="Cricket Tray, PAK Cricket, live cricket score widget, international cricket desktop widget, PSL IPL BBL BPL SA20 The Hundred live score, cricket tray app Windows, cricket menu bar app macOS, Pakistan cricket score, Muhammad Abubakar, mabs7" />
   <meta name="author" content="Muhammad Abubakar" />
   <meta name="robots" content="index, follow" />
@@ -41,8 +41,8 @@
         "description": "A minimalist desktop widget for Pakistan, senior international cricket, and major leagues (PSL, IPL, BPL, BBL, SA20, The Hundred), featuring an on-demand Match Center and Boxed Scorecard with batters, active bowler, last wicket, and recent overs. Floating bar on Windows; persistent floating score bar or optional menu bar ticker on macOS.",
         "url": "https://mabs7.github.io/cricket-tray/",
         "downloadUrl": "https://github.com/mabs7/cricket-tray/releases/latest",
-        "releaseNotes": "https://github.com/mabs7/cricket-tray/releases/tag/v3.0.1",
-        "softwareVersion": "v3.0.1",
+        "releaseNotes": "https://github.com/mabs7/cricket-tray/releases/tag/v3.0.2",
+        "softwareVersion": "v3.0.2",
         "image": "https://mabs7.github.io/cricket-tray/og-preview.png",
         "screenshot": "https://mabs7.github.io/cricket-tray/og-preview.png",
         "author": {
@@ -80,10 +80,10 @@
           },
           {
             "@type": "Question",
-            "name": "Does Cricket Tray require an API key or send analytics?",
+            "name": "Does Cricket Tray require an API key or collect personal data?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Cricket Tray works out of the box with zero API keys, zero accounts, and zero telemetry."
+              "text": "No. Cricket Tray works out of the box with zero API keys and zero accounts. To measure installs and active apps, it sends only an anonymous random install ID, OS name, and app version (never IPs or match history), which you can disable anytime via Share anonymous usage count."
             }
           }
         ]
@@ -1173,7 +1173,7 @@
       <a href="#" class="brand">
         <span class="brand-dot" aria-hidden="true"></span>
         <span>Cricket Tray</span>
-        <span class="version-pill" id="nav-version">v3.0.1</span>
+        <span class="version-pill" id="nav-version">v3.0.2</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#preview">Preview</a>
@@ -1226,7 +1226,7 @@
         <div class="keyword-strip">
           <span class="keyword-pill"><strong>100% Free</strong> &amp; Portable</span>
           <span class="keyword-pill"><strong>No API Key</strong> Required</span>
-          <span class="keyword-pill"><strong>Zero Telemetry</strong></span>
+          <span class="keyword-pill"><strong>Privacy-First</strong> · Opt-Out</span>
           <span class="keyword-pill"><strong>SHA-256</strong> Verified Updates</span>
         </div>
 
@@ -1425,10 +1425,10 @@
           </article>
 
           <article class="feature-card">
-            <span class="feature-tag">Resilient &amp; Private</span>
-            <h3>Stale-Safe, Zero Telemetry</h3>
+            <span class="feature-tag">Resilient &amp; Privacy-First</span>
+            <h3>Stale-Safe &amp; Privacy-First</h3>
             <p>
-              <strong>Retains the last reliable score</strong> during temporary feed outages, requires <strong>no API keys</strong>, and saves your team and layout locally.
+              <strong>Retains the last reliable score</strong> during temporary feed outages, requires <strong>no API keys</strong>, and counts only anonymous install IDs (opt-out anytime in menu).
             </p>
           </article>
         </div>
@@ -1523,9 +1523,9 @@
           </article>
 
           <article class="faq-card">
-            <h3>How do updates and settings work?</h3>
+            <h3>How do updates and privacy settings work?</h3>
             <p>
-              Preferences live locally in <code>CricketTray/settings.json</code> (migrated automatically from legacy <code>PakCricket</code> builds). Windows verifies release ZIPs via <strong>SHA-256</strong> with automatic rollback.
+              Preferences live locally in <code>CricketTray/settings.json</code> (migrated automatically from legacy <code>PakCricket</code> builds). Windows verifies release ZIPs via <strong>SHA-256</strong> with automatic rollback, and you can toggle <strong>Share anonymous usage count</strong> off anytime in the tray/bar menu.
             </p>
           </article>
         </div>
