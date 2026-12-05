@@ -1,0 +1,7 @@
+.cloudflare/
+.wrangler/
+.env*
+.DS_Store
+*token*
+*.zip
+node_modules/

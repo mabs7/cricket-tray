@@ -2240,7 +2240,7 @@
           const macAsset = data.assets.find(a => a.name === "CricketTray-Mac.zip")
             || data.assets.find(a => a.name === "PakCricket-Mac.zip" || a.name === "PakCricket.zip");
           if (winAsset) {
-            if (winAsset.browser_download_url) {
+            if (typeof winAsset.browser_download_url === "string" && winAsset.browser_download_url.startsWith("https://github.com/mabs7/cricket-tray/releases/download/")) {
               document.querySelectorAll('a[href*="CricketTray-Windows.zip"], a[href*="PakCricket-Windows.zip"]').forEach(el => {
                 el.href = winAsset.browser_download_url;
               });
@@ -2251,7 +2251,7 @@
             }
           }
           if (macAsset) {
-            if (macAsset.browser_download_url) {
+            if (typeof macAsset.browser_download_url === "string" && macAsset.browser_download_url.startsWith("https://github.com/mabs7/cricket-tray/releases/download/")) {
               document.querySelectorAll('a[href*="CricketTray-Mac.zip"], a[href*="PakCricket-Mac.zip"]').forEach(el => {
                 el.href = macAsset.browser_download_url;
               });
